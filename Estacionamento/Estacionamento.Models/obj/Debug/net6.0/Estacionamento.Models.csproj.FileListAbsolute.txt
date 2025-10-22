@@ -1,0 +1,11 @@
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\bin\Debug\net6.0\Estacionamento.Models.deps.json
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\bin\Debug\net6.0\Estacionamento.Models.dll
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\bin\Debug\net6.0\Estacionamento.Models.pdb
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\Estacionamento.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\Estacionamento.Models.AssemblyInfoInputs.cache
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\Estacionamento.Models.AssemblyInfo.cs
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\Estacionamento.Models.csproj.CoreCompileInputs.cache
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\Estacionamento.Models.dll
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\refint\Estacionamento.Models.dll
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\Estacionamento.Models.pdb
+C:\Users\claud\projetos\DIO\Projeto-Estacionamento\Estacionamento\Estacionamento.Models\obj\Debug\net6.0\ref\Estacionamento.Models.dll
